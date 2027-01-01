@@ -2,7 +2,7 @@
 
 A 3D browser game in four chapters. You hunt as an owl, sort the bones as a scientist, wake them as a witch, and then lead four small skeletons against the owl that ate them.
 
-No build step. Open `index.html`, or serve this folder as a static site. Every push to `main` redeploys the live site.
+No build step. Open `index.html`, or serve this folder as a static site. The live site is a Render static site that publishes `main`: https://gift-of-revenge.onrender.com. After pushing, start a deploy from the Render dashboard (Manual Deploy) or its API.
 
 | File | What it holds |
 | --- | --- |
