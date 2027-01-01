@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The gift of revenge</title>
+<meta name="claude:search" content="A 3D WebGL story game in four chapters, set on a moonlit night. Fly as an owl hunting critters in tall grass and cough up pellets, sort tiny bones as a scientist, wake the skeletons as a witch, then lead a mouse, gopher, rabbit and raccoon skeleton against the owl that ate them. A demo mode plays it all by itself. Teal meadow, bone ivory, coral witch-fire. Also: owl pellet game, skeleton stealth game, browser adventure.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=IM+Fell+DW+Pica:ital@0;1&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="title">
+<canvas id="view" aria-label="Game view"></canvas>
+<div id="vignette"></div>
+
+<div id="ears" aria-hidden="true"></div>
+<div id="tags" aria-hidden="true"></div>
+<section id="hud"></section>
+<div id="ring" hidden><i class="aim"></i><i class="band"></i><i class="move"></i><b></b></div>
+<p id="toast" role="status"></p>
+<p id="cap" aria-live="polite"></p>
+<div id="keys"></div>
+<div id="bars"><i></i><i></i></div>
+<button id="skip" hidden>Skip</button>
+
+<div id="touch" hidden>
+  <div id="stick"><i></i></div>
+  <div id="pads"></div>
+</div>
+
+<i id="democur" hidden></i>
+<div id="demobar"><b>Demo mode</b><span class="k">Press any key to take over</span><span class="f">Tap to take over</span><button id="demoexit">Exit</button></div>
+
+<div id="fade"></div>
+<div id="card" hidden><small></small><h2></h2><p></p></div>
+
+<main id="title">
+  <h1>The gift of revenge</h1>
+  <p>An owl eats them. A scientist puts their bones in order. A witch does the rest. You play all of them.</p>
+  <div id="start"><button id="begin" disabled>Loading…</button><button id="demo" hidden>Demo mode</button></div>
+  <nav id="chapters" aria-label="Chapters"></nav>
+</main>
+
+<div id="corner">
+  <button id="sound" aria-label="Sound on or off" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button>
+  <button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+</div>
+
+<dialog id="menu" aria-label="Paused">
+  <h2>Paused</h2>
+  <button data-do="resume">Keep playing</button>
+  <button data-do="restart">Restart this chapter</button>
+  <div id="menuchapters"></div>
+  <button data-do="title">Back to the start</button>
+</dialog>
+
+<noscript>This game needs JavaScript and WebGL.</noscript>
+<script src="https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js"></script>
+<script>window.THREE||document.write('<script src="lib/three.min.js"><\/script>')</script>
+<script src="js/core.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/bones.js"></script>
+<script src="js/creatures.js"></script>
+<script src="js/meadow.js"></script>
+<script src="js/lab.js"></script>
+<script src="js/act1-owl.js"></script>
+<script src="js/act2-scientist.js"></script>
+<script src="js/act3-witch.js"></script>
+<script src="js/act4-bones.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
